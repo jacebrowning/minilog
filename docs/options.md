@@ -57,8 +57,4 @@ log.init(…)
 
 # Records
 
-In addition to the standard [`LogRecord`](https://docs.python.org/3/library/logging.html#logrecord-attributes) attributes, the following additional patterns are available:
-
-| Logging Format | Description                                                                                                   |
-|----------------|---------------------------------------------------------------------------------------------------------------|
-| `%(relpath)s`  | Full pathname of the source file where the logging call was issued relative to the current working directory. |
+In addition to the standard [`LogRecord`](https://docs.python.org/3/library/logging.html#logrecord-attributes) attributes, `minilog` provides `%(relpath)s`. It shows the path of the source file that issued the logging call, relative to the current working directory.
